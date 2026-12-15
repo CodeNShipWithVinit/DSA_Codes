@@ -23,5 +23,4 @@ int main() {
 	    mp[arr[i]]++;
 	}
 	cout<<count;
-	cout<<Count;
 }
