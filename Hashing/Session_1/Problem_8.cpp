@@ -34,6 +34,7 @@ int main() {
     }
 
     cout << counter << endl;
+    cout<<counter<<endl;
 
     return 0;
 }
